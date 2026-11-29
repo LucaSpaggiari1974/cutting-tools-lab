@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:06:49Z",
+  "updatedAt": "2026-11-29T14:33:00Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -3366,11 +3366,61 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5515532",
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta CNMG120412MT TT8020: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
             "grade": "TT7100",
-            "edp": "5517269"
+            "edp": "5517269",
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5517269",
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta CNMG120412MT TT7100: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
+            }
           },
           {
             "grade": "TT9215",
@@ -3381,6 +3431,31 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5520476",
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta CNMG120412MT TT9215: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -4783,7 +4858,7 @@
       "newDirectEvidence": 3,
       "uniqueEdp": 71,
       "duplicateEdp": 0,
-      "scope": "EDP 5780187, 6213088, 5514886; nessuna nuova variante o pubblicazione certificata."
+      "scope": "EDP 5515532, 5517269, 5520476; nessuna nuova variante o pubblicazione certificata."
     }
   },
   "publicationValidation": {
