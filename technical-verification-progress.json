@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:35:58Z",
+  "updatedAt": "2026-11-29T07:39:20Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -2578,7 +2578,7 @@
               "checkedAt": "2026-11-24"
             },
             "directProductEvidence": {
-              "checkedAt": "2026-11-27",
+              "checkedAt": "2026-11-29",
               "source": "https://www.ingersoll-imc.com/product/5514708",
               "original": {
                 "fn": [
@@ -2600,7 +2600,21 @@
                 1.1938,
                 5.0038
               ],
-              "scope": "Scheda EDP esatta: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
+              "scope": "Intervalli articolo, conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale separato se disponibile; pubblicazione non verificata.",
+              "edp": "5514708",
+              "code": "CNMG120408MT TT8020",
+              "grade": "TT8020",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.031,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              }
             }
           },
           {
@@ -2807,7 +2821,46 @@
           },
           {
             "grade": "TT5080",
-            "edp": "5523007"
+            "edp": "5523007",
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5523007",
+              "edp": "5523007",
+              "code": "CNMG120408MT TT5080",
+              "grade": "TT5080",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.031,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Intervalli articolo, conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale separato se disponibile; pubblicazione non verificata."
+            }
           },
           {
             "grade": "TT7015",
@@ -2866,6 +2919,45 @@
                 5.0038
               ],
               "scope": "Identità nella tabella varianti ufficiale; intervalli della geometria comune (https://www.ingersoll-imc.com/product-family/301774), non scheda specifica EDP; VC e materiale specifico non documentati."
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5580420",
+              "edp": "5580420",
+              "code": "CNMG120408MT TT9080",
+              "grade": "TT9080",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.031,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Intervalli articolo, conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale separato se disponibile; pubblicazione non verificata."
             }
           },
           {
@@ -4535,9 +4627,10 @@
     "directProductAudit": {
       "date": "2026-11-29",
       "verifiedExistingVariants": 3,
+      "newDirectEvidence": 2,
       "uniqueEdp": 71,
       "duplicateEdp": 0,
-      "scope": "Schede EDP 5519912, 5520431, 5520609; nessuna nuova variante, VC o pubblicazione certificata."
+      "scope": "Schede EDP 5523007, 5580420, 5514708; nessuna nuova variante o pubblicazione certificata."
     }
   },
   "publicationValidation": {
