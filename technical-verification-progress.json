@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:16:16Z",
+  "updatedAt": "2026-11-29T06:35:58Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -2706,6 +2706,31 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5519912",
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -2717,6 +2742,31 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5520431",
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -2728,6 +2778,31 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5520609",
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -4462,7 +4537,7 @@
       "verifiedExistingVariants": 3,
       "uniqueEdp": 71,
       "duplicateEdp": 0,
-      "scope": "Schede EDP 5514742, 5516534, 5516743; nessuna nuova variante, VC o pubblicazione certificata."
+      "scope": "Schede EDP 5519912, 5520431, 5520609; nessuna nuova variante, VC o pubblicazione certificata."
     }
   },
   "publicationValidation": {
