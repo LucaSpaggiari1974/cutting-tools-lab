@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:33:00Z",
+  "updatedAt": "2026-11-29T15:29:02Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -3467,6 +3467,45 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5520543",
+              "edp": "5520543",
+              "code": "CNMG120412MT TT9225",
+              "grade": "TT9225",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.047,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Intervalli articolo; conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale separato se disponibile. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -3478,11 +3517,89 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5520613",
+              "edp": "5520613",
+              "code": "CNMG120412MT TT9235",
+              "grade": "TT9235",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.047,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Intervalli articolo; conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale separato se disponibile. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
             "grade": "TT5080",
-            "edp": "5523008"
+            "edp": "5523008",
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5523008",
+              "edp": "5523008",
+              "code": "CNMG120412MT TT5080",
+              "grade": "TT5080",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.047,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Intervalli articolo; conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale separato se disponibile. Presenza nel catalogo distribuito non verificata."
+            }
           },
           {
             "grade": "TT7015",
@@ -4858,7 +4975,7 @@
       "newDirectEvidence": 3,
       "uniqueEdp": 71,
       "duplicateEdp": 0,
-      "scope": "EDP 5515532, 5517269, 5520476; nessuna nuova variante o pubblicazione certificata."
+      "scope": "EDP 5520543, 5520613, 5523008; nessuna nuova variante o pubblicazione certificata."
     }
   },
   "publicationValidation": {
