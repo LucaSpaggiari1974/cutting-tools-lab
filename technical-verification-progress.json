@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:26:39Z",
+  "updatedAt": "2026-11-29T03:16:16Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -2612,15 +2612,90 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5514742",
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta CNMG120408MT TT5100: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato, se documentato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
             "grade": "TT7100",
-            "edp": "5516534"
+            "edp": "5516534",
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5516534",
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta CNMG120408MT TT7100: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato, se documentato. Presenza nel catalogo distribuito non verificata."
+            }
           },
           {
             "grade": "PV3010",
-            "edp": "5516743"
+            "edp": "5516743",
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5516743",
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta CNMG120408MT PV3010: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato, se documentato. Presenza nel catalogo distribuito non verificata."
+            }
           },
           {
             "grade": "TT9225",
@@ -4383,11 +4458,11 @@
       "scope": "Evidenza generale per grado esatto; nessuna promozione automatica nel catalogo."
     },
     "directProductAudit": {
-      "date": "2026-11-27",
-      "verifiedExistingVariants": 2,
+      "date": "2026-11-29",
+      "verifiedExistingVariants": 3,
       "uniqueEdp": 71,
       "duplicateEdp": 0,
-      "scope": "Schede EDP esatte 6304186 e 5514708; 5740043 non accessibile (HTTP 403), da riprovare. Nessuna nuova variante o VC; importazione e pubblicazione non certificate."
+      "scope": "Schede EDP 5514742, 5516534, 5516743; nessuna nuova variante, VC o pubblicazione certificata."
     }
   },
   "publicationValidation": {
