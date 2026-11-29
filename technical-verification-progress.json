@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:39:20Z",
+  "updatedAt": "2026-11-29T09:47:32Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -3043,6 +3043,42 @@
                 5.0038
               ],
               "scope": "Identità nella tabella varianti ufficiale; intervalli della geometria comune, non scheda specifica EDP; VC non documentata."
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/6212319",
+              "edp": "6212319",
+              "code": "CNMG120408MT TT8105B",
+              "grade": "TT8105B",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.031,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "sourceFnInRev": [
+                0.007,
+                0.022
+              ],
+              "sourceApIn": [
+                0.047,
+                0.197
+              ],
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "conversion": "1 pollice = 25,4 mm",
+              "scope": "Scheda EDP ufficiale ricontrollata; intervalli specifici articolo, VC specifica non documentata; materiale generale separato; snapshot e pubblicazione non verificati."
             }
           },
           {
@@ -3056,7 +3092,7 @@
               "checkedAt": "2026-11-24"
             },
             "directProductEvidence": {
-              "checkedAt": "2026-11-26",
+              "checkedAt": "2026-11-29",
               "source": "https://www.ingersoll-imc.com/product/6213082",
               "edp": "6213082",
               "code": "CNMG120408MT TT8115B",
@@ -3089,7 +3125,7 @@
                 5.0038
               ],
               "conversion": "1 pollice = 25,4 mm",
-              "scope": "Scheda ufficiale indicizzata (copia del mese precedente); intervalli specifici articolo, VC non documentata; materiale generale separato; snapshot e pubblicazione non verificati."
+              "scope": "Scheda EDP ufficiale ricontrollata; intervalli specifici articolo, VC specifica non documentata; materiale generale separato; snapshot e pubblicazione non verificati."
             }
           },
           {
@@ -3103,8 +3139,8 @@
               "checkedAt": "2026-11-24"
             },
             "directProductEvidence": {
-              "checkedAt": "2026-11-26",
-              "source": "https://ingersoll-imc.com/product/6212912",
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/6212912",
               "edp": "6212912",
               "code": "CNMG120408MT TT8125B",
               "grade": "TT8125B",
@@ -3136,7 +3172,7 @@
                 5.0038
               ],
               "conversion": "1 pollice = 25,4 mm",
-              "scope": "Scheda ufficiale indicizzata; intervalli specifici articolo, VC non documentata; materiale generale separato; pubblicazione non verificata."
+              "scope": "Scheda EDP ufficiale ricontrollata; intervalli specifici articolo, VC specifica non documentata; materiale generale separato; snapshot e pubblicazione non verificati."
             }
           },
           {
@@ -4627,10 +4663,10 @@
     "directProductAudit": {
       "date": "2026-11-29",
       "verifiedExistingVariants": 3,
-      "newDirectEvidence": 2,
+      "newDirectEvidence": 1,
       "uniqueEdp": 71,
       "duplicateEdp": 0,
-      "scope": "Schede EDP 5523007, 5580420, 5514708; nessuna nuova variante o pubblicazione certificata."
+      "scope": "EDP 6212319, 6213082, 6212912; nessuna nuova variante o pubblicazione certificata."
     }
   },
   "publicationValidation": {
