@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:47:32Z",
+  "updatedAt": "2026-11-29T12:06:49Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -2977,6 +2977,45 @@
                 5.0038
               ],
               "scope": "Identità nella tabella varianti ufficiale; intervalli della geometria comune (https://www.ingersoll-imc.com/product-family/301774), non scheda specifica EDP; VC e materiale specifico non documentati."
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5780187",
+              "edp": "5780187",
+              "code": "CNMG120408MT CT3000",
+              "grade": "CT3000",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.031,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Intervalli articolo; conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale separato se disponibile; presenza nel catalogo distribuito e pubblicazione non verificate."
             }
           },
           {
@@ -3184,6 +3223,45 @@
               "source": "https://www.ingersoll-imc.com/product-lines/tt81xx-turning-grades",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/6213088",
+              "edp": "6213088",
+              "code": "CNMG120408MT TT8135B",
+              "grade": "TT8135B",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.031,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.007,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.047,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.1778,
+                0.5588
+              ],
+              "apMm": [
+                1.1938,
+                5.0038
+              ],
+              "scope": "Intervalli articolo; conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale separato se disponibile; presenza nel catalogo distribuito e pubblicazione non verificate."
             }
           }
         ],
@@ -3238,6 +3316,45 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-29",
+              "source": "https://www.ingersoll-imc.com/product/5514886",
+              "edp": "5514886",
+              "code": "CNMG120412MT TT5100",
+              "grade": "TT5100",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.047,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Intervalli articolo; conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale separato se disponibile; presenza nel catalogo distribuito e pubblicazione non verificate."
             }
           },
           {
@@ -4663,10 +4780,10 @@
     "directProductAudit": {
       "date": "2026-11-29",
       "verifiedExistingVariants": 3,
-      "newDirectEvidence": 1,
+      "newDirectEvidence": 3,
       "uniqueEdp": 71,
       "duplicateEdp": 0,
-      "scope": "EDP 6212319, 6213082, 6212912; nessuna nuova variante o pubblicazione certificata."
+      "scope": "EDP 5780187, 6213088, 5514886; nessuna nuova variante o pubblicazione certificata."
     }
   },
   "publicationValidation": {
