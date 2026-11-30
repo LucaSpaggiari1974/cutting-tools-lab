@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:35:13Z",
+  "updatedAt": "2026-11-30T05:14:21Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -3832,6 +3832,31 @@
               "source": "https://www.ingersoll-imc.com/product-lines/tt81xx-turning-grades",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-30",
+              "source": "https://www.ingersoll-imc.com/product/6212684",
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.079,
+                  0.256
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                2.0066,
+                6.5024
+              ],
+              "scope": "Scheda EDP esatta CNMG160608MT TT8125B: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -5115,9 +5140,9 @@
       "date": "2026-11-30",
       "verifiedExistingVariants": 1,
       "newDirectEvidence": 1,
-      "uniqueEdp": 71,
-      "duplicateEdp": 0,
-      "scope": "EDP 5523617; accesso alle schede 6212684 e 5523786 negato temporaneamente; nessuna nuova variante o pubblicazione certificata."
+      "uniqueEdp": 76,
+      "duplicateEdp": 49,
+      "scope": "EDP 6212684 verificato direttamente; EDP 5523786 ancora inaccessibile (403). Nessuna nuova variante o pubblicazione certificata."
     }
   },
   "publicationValidation": {
