@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:29:02Z",
+  "updatedAt": "2026-11-30T02:52:55Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -3614,6 +3614,45 @@
               "source": "https://www.ingersoll-imc.com/product-lines/tt81xx-turning-grades",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-30",
+              "source": "https://www.ingersoll-imc.com/product/6213087",
+              "edp": "6213087",
+              "code": "CNMG120412MT TT8115B",
+              "grade": "TT8115B",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.047,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Intervalli articolo; conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -3625,6 +3664,45 @@
               "source": "https://www.ingersoll-imc.com/product-lines/tt81xx-turning-grades",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-30",
+              "source": "https://www.ingersoll-imc.com/product/6212922",
+              "edp": "6212922",
+              "code": "CNMG120412MT TT8125B",
+              "grade": "TT8125B",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.047,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Intervalli articolo; conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -3636,6 +3714,45 @@
               "source": "https://www.ingersoll-imc.com/product-lines/tt81xx-turning-grades",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-11-30",
+              "source": "https://www.ingersoll-imc.com/product/6212323",
+              "edp": "6212323",
+              "code": "CNMG120412MT TT8105B",
+              "grade": "TT8105B",
+              "application": "Tornitura media",
+              "geometry": {
+                "shape": "rombo negativo",
+                "includedAngleDeg": 80,
+                "indexes": 4,
+                "inscribedCircleIn": 0.5,
+                "cornerRadiusIn": 0.047,
+                "cuttingEdgeLengthIn": 0.508,
+                "thicknessIn": 0.187,
+                "hand": "neutro"
+              },
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Intervalli articolo; conversione 25,4 mm/pollice. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           }
         ],
@@ -4970,12 +5087,12 @@
       "scope": "Evidenza generale per grado esatto; nessuna promozione automatica nel catalogo."
     },
     "directProductAudit": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "verifiedExistingVariants": 3,
       "newDirectEvidence": 3,
       "uniqueEdp": 71,
       "duplicateEdp": 0,
-      "scope": "EDP 5520543, 5520613, 5523008; nessuna nuova variante o pubblicazione certificata."
+      "scope": "EDP 6213087, 6212922, 6212323; nessuna nuova variante o pubblicazione certificata."
     }
   },
   "publicationValidation": {
