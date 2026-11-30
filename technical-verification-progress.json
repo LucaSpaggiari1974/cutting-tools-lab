@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T02:52:55Z",
+  "updatedAt": "2026-11-30T03:35:13Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -3603,7 +3603,32 @@
           },
           {
             "grade": "TT7015",
-            "edp": "5523617"
+            "edp": "5523617",
+            "directProductEvidence": {
+              "checkedAt": "2026-11-30",
+              "source": "https://www.ingersoll-imc.com/product/5523617",
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.059,
+                  0.197
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                1.4986,
+                5.0038
+              ],
+              "scope": "Scheda EDP esatta CNMG120412MT TT7015: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
+            }
           },
           {
             "grade": "TT8115B",
@@ -5088,11 +5113,11 @@
     },
     "directProductAudit": {
       "date": "2026-11-30",
-      "verifiedExistingVariants": 3,
-      "newDirectEvidence": 3,
+      "verifiedExistingVariants": 1,
+      "newDirectEvidence": 1,
       "uniqueEdp": 71,
       "duplicateEdp": 0,
-      "scope": "EDP 6213087, 6212922, 6212323; nessuna nuova variante o pubblicazione certificata."
+      "scope": "EDP 5523617; accesso alle schede 6212684 e 5523786 negato temporaneamente; nessuna nuova variante o pubblicazione certificata."
     }
   },
   "publicationValidation": {
