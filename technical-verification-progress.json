@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:35:35Z",
+  "updatedAt": "2026-12-03T02:19:31Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -4411,6 +4411,31 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-12-03",
+              "source": "https://www.ingersoll-imc.com/product/5520548",
+              "original": {
+                "fn": [
+                  0.01,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.118,
+                  0.315
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.254,
+                0.5588
+              ],
+              "apMm": [
+                2.9972,
+                8.001
+              ],
+              "scope": "Scheda EDP esatta CNMG190612MT TT9225: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -4423,17 +4448,92 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-12-03",
+              "source": "https://www.ingersoll-imc.com/product/5523792",
+              "original": {
+                "fn": [
+                  0.01,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.118,
+                  0.315
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.254,
+                0.5588
+              ],
+              "apMm": [
+                2.9972,
+                8.001
+              ],
+              "scope": "Scheda EDP esatta CNMG190612MT TT7005: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
             "grade": "TT5080",
             "edp": "5523117",
-            "source": "https://www.ingersoll-imc.com/product?ecatProductId=38773"
+            "source": "https://www.ingersoll-imc.com/product?ecatProductId=38773",
+            "directProductEvidence": {
+              "checkedAt": "2026-12-03",
+              "source": "https://www.ingersoll-imc.com/product/5523117",
+              "original": {
+                "fn": [
+                  0.01,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.118,
+                  0.315
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.254,
+                0.5588
+              ],
+              "apMm": [
+                2.9972,
+                8.001
+              ],
+              "scope": "Scheda EDP esatta CNMG190612MT TT5080: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
+            }
           },
           {
             "grade": "TT9080",
             "edp": "6118083",
-            "source": "https://www.ingersoll-imc.com/product?ecatProductId=38773"
+            "source": "https://www.ingersoll-imc.com/product?ecatProductId=38773",
+            "directProductEvidence": {
+              "checkedAt": "2026-12-03",
+              "source": "https://www.ingersoll-imc.com/product/6118083",
+              "original": {
+                "fn": [
+                  0.01,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.118,
+                  0.315
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.254,
+                0.5588
+              ],
+              "apMm": [
+                2.9972,
+                8.001
+              ],
+              "scope": "Scheda EDP esatta CNMG190612MT TT9080: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
+            }
           },
           {
             "grade": "TT8125B",
@@ -5212,12 +5312,12 @@
       "scope": "Evidenza generale per grado esatto; nessuna promozione automatica nel catalogo."
     },
     "directProductAudit": {
-      "date": "2026-12-02",
-      "verifiedExistingVariants": 3,
-      "newDirectEvidence": 3,
+      "date": "2026-12-03",
+      "verifiedExistingVariants": 4,
+      "newDirectEvidence": 4,
       "uniqueEdp": 76,
       "duplicateEdp": 49,
-      "scope": "Tre EDP esatti CNMG190612MT verificati; nessuna nuova variante creata, nessuna promozione o pubblicazione certificata."
+      "scope": "Quattro EDP esatti CNMG190612MT verificati; nessuna nuova variante creata, nessuna promozione o pubblicazione certificata. Conversioni controllate con fattore 25,4."
     }
   },
   "publicationValidation": {
