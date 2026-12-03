@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:30:58Z",
+  "updatedAt": "2026-12-03T15:39:45Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -4174,6 +4174,31 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-12-03",
+              "source": "https://www.ingersoll-imc.com/product/5515896",
+              "original": {
+                "fn": [
+                  0.009,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.079,
+                  0.256
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2286,
+                0.5588
+              ],
+              "apMm": [
+                2.0066,
+                6.5024
+              ],
+              "scope": "Scheda ufficiale indicizzata EDP esatto, rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -4186,6 +4211,31 @@
               "source": "https://www.ingersoll-imc.com/product-lines/tt81xx-turning-grades",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-12-03",
+              "source": "https://www.ingersoll-imc.com/product/6213016",
+              "original": {
+                "fn": [
+                  0.009,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.079,
+                  0.256
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2286,
+                0.5588
+              ],
+              "apMm": [
+                2.0066,
+                6.5024
+              ],
+              "scope": "Scheda ufficiale indicizzata EDP esatto, rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -4198,6 +4248,31 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-12-03",
+              "source": "https://www.ingersoll-imc.com/product/5515314",
+              "original": {
+                "fn": [
+                  0.009,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.079,
+                  0.256
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2286,
+                0.5588
+              ],
+              "apMm": [
+                2.0066,
+                6.5024
+              ],
+              "scope": "Scheda ufficiale indicizzata EDP esatto, rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale generale del grado separato. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
@@ -5372,11 +5447,15 @@
     "latestDirectEvidenceRun": {
       "date": "2026-12-03",
       "edp": [
-        "5523786",
-        "5580742"
+        "5515896",
+        "6213016",
+        "5515314"
       ],
-      "newDirectEvidence": 2,
-      "scope": "Due varianti esistenti, nessun nuovo articolo; conversioni 25,4 controllate, nessuna promozione o pubblicazione certificata."
+      "newDirectEvidence": 3,
+      "scope": "Tre varianti esistenti, conversioni 25,4 controllate; nessuna promozione o pubblicazione certificata.",
+      "familyVariantCount": 71,
+      "uniqueEdp": 71,
+      "duplicateEdp": 0
     }
   },
   "publicationValidation": {
