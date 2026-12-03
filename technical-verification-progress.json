@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:19:31Z",
+  "updatedAt": "2026-12-03T14:30:58Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -3868,11 +3868,61 @@
               "source": "https://www.ingersoll-imc.com/support/turning-grades-cross-reference",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-12-03",
+              "source": "https://www.ingersoll-imc.com/product/5523786",
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.079,
+                  0.256
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                2.0066,
+                6.5024
+              ],
+              "scope": "Scheda EDP esatta CNMG160608MT TT7005: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale per grado separato. Fonte indicizzata ufficiale, presenza nello snapshot non verificata."
             }
           },
           {
             "grade": "TT7015",
-            "edp": "5580742"
+            "edp": "5580742",
+            "directProductEvidence": {
+              "checkedAt": "2026-12-03",
+              "source": "https://www.ingersoll-imc.com/product/5580742",
+              "original": {
+                "fn": [
+                  0.008,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.079,
+                  0.256
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2032,
+                0.5588
+              ],
+              "apMm": [
+                2.0066,
+                6.5024
+              ],
+              "scope": "Scheda EDP esatta CNMG160608MT TT7015: rombo negativo 80°, quattro taglienti, tornitura media. VC specifica non documentata; materiale per grado separato. Fonte indicizzata ufficiale, presenza nello snapshot non verificata."
+            }
           }
         ],
         "scope": "Combinazioni dalla tabella ufficiale indicizzata; la pagina corrente mostra solo TT8125B. TT7005 e TT7015 documentati storicamente, disponibilità corrente non confermata. FN/AP geometrici convertiti da pollici; presenza nel catalogo da verificare.",
@@ -5318,6 +5368,15 @@
       "uniqueEdp": 76,
       "duplicateEdp": 49,
       "scope": "Quattro EDP esatti CNMG190612MT verificati; nessuna nuova variante creata, nessuna promozione o pubblicazione certificata. Conversioni controllate con fattore 25,4."
+    },
+    "latestDirectEvidenceRun": {
+      "date": "2026-12-03",
+      "edp": [
+        "5523786",
+        "5580742"
+      ],
+      "newDirectEvidence": 2,
+      "scope": "Due varianti esistenti, nessun nuovo articolo; conversioni 25,4 controllate, nessuna promozione o pubblicazione certificata."
     }
   },
   "publicationValidation": {
