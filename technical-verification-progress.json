@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:39:45Z",
+  "updatedAt": "2026-12-04T04:48:43Z",
   "status": "in-progress",
   "manufacturer": "Ingersoll",
   "batchTarget": 50,
@@ -4285,12 +4285,62 @@
               "source": "https://www.ingersoll-imc.com/product-lines/tt81xx-turning-grades",
               "scope": "Applicazione generale del grado; non esclusiva, non prova di VC né di idoneità per ogni condizione.",
               "checkedAt": "2026-11-24"
+            },
+            "directProductEvidence": {
+              "checkedAt": "2026-12-04",
+              "source": "https://www.ingersoll-imc.com/product/6212574",
+              "original": {
+                "fn": [
+                  0.009,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.079,
+                  0.256
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2286,
+                0.5588
+              ],
+              "apMm": [
+                2.0066,
+                6.5024
+              ],
+              "scope": "Scheda EDP esatta: rombo negativo 80°, quattro taglienti, tornitura media. Intervalli geometrici, non condizioni specifiche per materiale; VC non documentata. Presenza nel catalogo distribuito non verificata."
             }
           },
           {
             "grade": "TT8135",
             "edp": "5522646",
-            "source": "https://www.ingersoll-imc.com/product/5522646"
+            "source": "https://www.ingersoll-imc.com/product/5522646",
+            "directProductEvidence": {
+              "checkedAt": "2026-12-04",
+              "source": "https://www.ingersoll-imc.com/product/5522646",
+              "original": {
+                "fn": [
+                  0.009,
+                  0.022
+                ],
+                "fnUnit": "in/rev",
+                "ap": [
+                  0.079,
+                  0.256
+                ],
+                "apUnit": "in"
+              },
+              "fnMmRev": [
+                0.2286,
+                0.5588
+              ],
+              "apMm": [
+                2.0066,
+                6.5024
+              ],
+              "scope": "Scheda EDP esatta: rombo negativo 80°, quattro taglienti, tornitura media. Intervalli geometrici, non condizioni specifiche per materiale; VC non documentata. Presenza nel catalogo distribuito non verificata."
+            }
           }
         ],
         "scope": "Cinque combinazioni esatte confermate da schede EDP ufficiali; rombo negativo 80°, quattro taglienti. FN/AP confermati dalla tabella geometrica e dalle prime tre schede EDP; VC e materiale per grado separati, presenza nel catalogo e importazione da verificare. TT8135 non equivale a TT8135B.",
