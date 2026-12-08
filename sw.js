@@ -1,4 +1,4 @@
-const CACHE="cutting-tools-lab-v28";
+const CACHE="cutting-tools-lab-v29";
 const APP=["./","./index.html"];
 
 self.addEventListener("install",event=>{
