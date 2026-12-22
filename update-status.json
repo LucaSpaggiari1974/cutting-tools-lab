@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:15:50Z",
+  "updatedAt": "2026-12-22T23:51:16Z",
   "run": "daily",
   "changed": true,
   "catalogItems": 1217,
@@ -44,7 +44,7 @@
   "errors": [
     {
       "maker": "Sumitomo Electric Hardmetal",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ]
 }
